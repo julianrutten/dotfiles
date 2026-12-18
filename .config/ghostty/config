@@ -1,0 +1,7 @@
+keybind = f11=toggle_fullscreen
+# Initial window size in terminal grid cells (columns x rows)
+window-width = 120
+window-height = 40
+
+# Custom text size (set in points, defaults to 12 or 13 on most Linux environments)
+font-size = 14
